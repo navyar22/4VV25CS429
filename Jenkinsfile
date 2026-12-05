@@ -12,7 +12,7 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running navya.py...'
-                bat 'python navya.py'
+                bat 'C:\Users\Navya R\AppData\Local\Programs\Python\Python311\python.exe navya.py'
             }
         }
 
